@@ -1,0 +1,222 @@
+{
+  "data_sha256": "5b0d329d9ebaaa81ab0e030f7d97093cc4d27be8eadbefba5f7436985446fd6b",
+  "quality": {
+    "raw_rows": 108423,
+    "labelled_rows": 108422,
+    "missing": {
+      "ID": 1,
+      "Qualifications": 26,
+      "Employment_Type": 28,
+      "Age": 19,
+      "Pincode": 1,
+      "Gender": 1,
+      "Product_Code": 1,
+      "Loan_Amount": 1,
+      "LTV": 1,
+      "Resident_Type": 20,
+      "Net_salary": 24,
+      "Final_Tier": 23,
+      "Make_Code": 4,
+      "Model_Description": 4,
+      "Model_Variant": 4,
+      "PAST_LOANS_ACTIVE": 1,
+      "Decision": 1
+    },
+    "class_counts": {
+      "APPROVED": 102724,
+      "DECLINED": 5698
+    },
+    "repeated_base_predictors": 148,
+    "invalid_numeric_counts": {
+      "Age": 19,
+      "Net_salary": 23,
+      "Loan_Amount": 0,
+      "LTV": 0
+    },
+    "zero_ltv": 65,
+    "invalid_age": 1105,
+    "conflicting_compact_groups": 26
+  },
+  "selected": {
+    "fields": [
+      "Age",
+      "Net_salary",
+      "Loan_Amount",
+      "LTV",
+      "Product_Code"
+    ],
+    "depth": 6,
+    "threshold": 0.0506448792972766,
+    "accuracy": 0.6149555115024664,
+    "balanced_accuracy": 0.6953028494793014,
+    "declined_precision": 0.09942235058875805,
+    "declined_recall": 0.7850877192982456,
+    "declined_f1": 0.17649378820745415,
+    "auroc": 0.7608119551957603,
+    "average_precision": 0.1472429036459638,
+    "confusion_matrix": [
+      [
+        12444,
+        8107
+      ],
+      [
+        245,
+        895
+      ]
+    ]
+  },
+  "candidates": [
+    {
+      "fields": [
+        "Age",
+        "Net_salary",
+        "Loan_Amount",
+        "LTV",
+        "Product_Code"
+      ],
+      "depth": 4,
+      "threshold": 0.05233979621476246,
+      "accuracy": 0.6281868055875709,
+      "balanced_accuracy": 0.6944144093385134,
+      "declined_precision": 0.10095655180361876,
+      "declined_recall": 0.7684210526315789,
+      "declined_f1": 0.17846592645411022,
+      "auroc": 0.7597055720172409,
+      "average_precision": 0.14578631814530146,
+      "confusion_matrix": [
+        [
+          12750,
+          7801
+        ],
+        [
+          264,
+          876
+        ]
+      ]
+    },
+    {
+      "fields": [
+        "Age",
+        "Net_salary",
+        "Loan_Amount",
+        "LTV",
+        "Product_Code"
+      ],
+      "depth": 6,
+      "threshold": 0.0506448792972766,
+      "accuracy": 0.6149555115024664,
+      "balanced_accuracy": 0.6953028494793014,
+      "declined_precision": 0.09942235058875805,
+      "declined_recall": 0.7850877192982456,
+      "declined_f1": 0.17649378820745415,
+      "auroc": 0.7608119551957603,
+      "average_precision": 0.1472429036459638,
+      "confusion_matrix": [
+        [
+          12444,
+          8107
+        ],
+        [
+          245,
+          895
+        ]
+      ]
+    },
+    {
+      "fields": [
+        "Age",
+        "Net_salary",
+        "Loan_Amount",
+        "LTV",
+        "Product_Code",
+        "Employment_Type",
+        "PAST_LOANS_ACTIVE"
+      ],
+      "depth": 4,
+      "threshold": 0.0449343674303199,
+      "accuracy": 0.581808123184731,
+      "balanced_accuracy": 0.6972803218693417,
+      "declined_precision": 0.09597554763117677,
+      "declined_recall": 0.8263157894736842,
+      "declined_f1": 0.17197626654495665,
+      "auroc": 0.7653634262045557,
+      "average_precision": 0.15126052918646346,
+      "confusion_matrix": [
+        [
+          11678,
+          8873
+        ],
+        [
+          198,
+          942
+        ]
+      ]
+    },
+    {
+      "fields": [
+        "Age",
+        "Net_salary",
+        "Loan_Amount",
+        "LTV",
+        "Product_Code",
+        "Employment_Type",
+        "PAST_LOANS_ACTIVE"
+      ],
+      "depth": 6,
+      "threshold": 0.050210727415060406,
+      "accuracy": 0.6266193352081508,
+      "balanced_accuracy": 0.6977298667329117,
+      "declined_precision": 0.10147749398694307,
+      "declined_recall": 0.7771929824561403,
+      "declined_f1": 0.17951575321649277,
+      "auroc": 0.7649543455007526,
+      "average_precision": 0.15280063985749062,
+      "confusion_matrix": [
+        [
+          12706,
+          7845
+        ],
+        [
+          254,
+          886
+        ]
+      ]
+    }
+  ],
+  "internal_test": {
+    "accuracy": 0.6140715109573242,
+    "balanced_accuracy": 0.6789918250585794,
+    "declined_precision": 0.0957708659655404,
+    "declined_recall": 0.7515364354697103,
+    "declined_f1": 0.16989183288677184,
+    "auroc": 0.7434594184032974,
+    "average_precision": 0.138194650254571,
+    "confusion_matrix": [
+      [
+        12454,
+        8082
+      ],
+      [
+        283,
+        856
+      ]
+    ]
+  },
+  "split_sizes": {
+    "train": 65056,
+    "validation": 21691,
+    "test": 21675
+  },
+  "majority_accuracy": 0.9474509803921569,
+  "latency_ms": {
+    "median": 11.609849985688925,
+    "p95": 28.38976014172658
+  },
+  "versions": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.2",
+    "catboost": "1.2.10",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  }
+}
